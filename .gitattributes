@@ -1,6 +1,13 @@
 * text=auto eol=lf
-src/** linguist-vendored=false linguist-generated=false linguist-detectable=true
-scripts/** linguist-vendored=false linguist-generated=false linguist-detectable=true
-cli/** linguist-vendored=false linguist-generated=false linguist-detectable=true
-tools/** linguist-vendored=false linguist-generated=false linguist-detectable=true
-skills/** linguist-vendored=false linguist-generated=false linguist-detectable=true
+*.ts linguist-language=TypeScript
+*.tsx linguist-language=TypeScript
+*.py linguist-language=Python
+*.js linguist-language=JavaScript
+*.cjs linguist-language=JavaScript
+*.sh linguist-language=Shell
+*.ps1 linguist-language=PowerShell
+src/** linguist-vendored=false linguist-generated=false
+scripts/** linguist-vendored=false linguist-generated=false
+cli/** linguist-vendored=false linguist-generated=false
+tools/** linguist-vendored=false linguist-generated=false
+skills/** linguist-vendored=false linguist-generated=false
