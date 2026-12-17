@@ -128,10 +128,10 @@ function main() {
       methodNote = "Cư trú >=3th (5 bậc)";
       if (rdFlag === "true" || rdFlag === "exempt") {
         tax = 0;
-        methodNote += " — Miễn NQ198";
+        methodNote += " - Miễn NQ198";
       } else if (rdFlag === "half") {
         tax = Math.round(tax * 0.5);
-        methodNote += " — Giảm 50% NQ198";
+        methodNote += " - Giảm 50% NQ198";
       }
       tnctRes22 += tnct;
       if (tax > 0) {
@@ -197,7 +197,7 @@ function main() {
     return;
   }
 
-  console.log("# BẢNG TÍNH THUẾ TNCN (CHUẨN 2026: GIẢM TRỪ 15,5TR / 6,2TR — BIỂU 5 BẬC)");
+  console.log("# BẢNG TÍNH THUẾ TNCN (CHUẨN 2026: GIẢM TRỪ 15,5TR / 6,2TR - BIỂU 5 BẬC)");
   console.log("\n| Mã NV | Họ tên | Phương pháp | TNCT | BH bắt buộc | NPT | TNTT | Thuế TNCN | Thực lĩnh |");
   console.log("| :--- | :--- | :--- | ---: | ---: | :-: | ---: | ---: | ---: |");
   for (const d of details) {

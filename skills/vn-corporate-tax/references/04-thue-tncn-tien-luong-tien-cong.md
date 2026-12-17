@@ -4,7 +4,7 @@
 Theo **Nghị quyết số `110/2025/UBTVQH15`** và **Luật Thuế TNCN số `109/2025/QH15`**, áp dụng từ kỳ tính thuế năm `2026`:
 - **Giảm trừ bản thân người nộp thuế:** **`15.500.000 đồng/tháng`** (`186.000.000 đồng/năm`).
 - **Giảm trừ mỗi người phụ thuộc:** **`6.200.000 đồng/tháng`** (`74.400.000 đồng/năm`).
-- **Các khoản bảo hiểm bắt buộc được trừ:** BHXH (8%), BHYT (1,5%), BHTN (1%) — tổng **10,5%** trên lương đóng BHXH của người lao động (hoặc theo mức trần quy định từng thời kỳ).
+- **Các khoản bảo hiểm bắt buộc được trừ:** BHXH (8%), BHYT (1,5%), BHTN (1%) - tổng **10,5%** trên lương đóng BHXH của người lao động (hoặc theo mức trần quy định từng thời kỳ).
 
 ---
 
@@ -14,10 +14,10 @@ Theo **Nghị quyết số `110/2025/UBTVQH15`** và **Luật Thuế TNCN số `
 | Bậc | Thu nhập tính thuế (TNTT) / tháng | Thu nhập tính thuế / năm | Thuế suất | Công thức tính nhanh (tháng) |
 | :-: | :--- | :--- | :---: | :--- |
 | **1** | Đến `10 triệu đồng` | Đến `120 triệu đồng` | **5%** | `TNTT × 5%` |
-| **2** | Trên `10` đến `30 triệu đồng` | Trên `120` đến `360 triệu đồng` | **10%** | `TNTT × 10% − 500.000 đ` |
-| **3** | Trên `30` đến `60 triệu đồng` | Trên `360` đến `720 triệu đồng` | **20%** | `TNTT × 20% − 3.500.000 đ` |
-| **4** | Trên `60` đến `100 triệu đồng` | Trên `720` đến `1.200 triệu đồng` | **30%** | `TNTT × 30% − 9.500.000 đ` |
-| **5** | Trên `100 triệu đồng` | Trên `1.200 triệu đồng` | **35%** | `TNTT × 35% − 14.500.000 đ` |
+| **2** | Trên `10` đến `30 triệu đồng` | Trên `120` đến `360 triệu đồng` | **10%** | `TNTT × 10% - 500.000 đ` |
+| **3** | Trên `30` đến `60 triệu đồng` | Trên `360` đến `720 triệu đồng` | **20%** | `TNTT × 20% - 3.500.000 đ` |
+| **4** | Trên `60` đến `100 triệu đồng` | Trên `720` đến `1.200 triệu đồng` | **30%** | `TNTT × 30% - 9.500.000 đ` |
+| **5** | Trên `100 triệu đồng` | Trên `1.200 triệu đồng` | **35%** | `TNTT × 35% - 14.500.000 đ` |
 
 $$\text{TNTT} = \max\Big(0,\; \text{Tổng thu nhập chịu thuế} - \text{BH bắt buộc} - 15.500.000 - (\text{Số NPT} \times 6.200.000) - \text{Giảm trừ khác}\Big)$$
 

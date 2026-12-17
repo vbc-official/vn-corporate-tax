@@ -1,6 +1,6 @@
 # Thuế Nhà Thầu (`01/NTNN`), Chế Độ Kế Toán 2026 & Nộp eTax
 
-## 1. Thuế Nhà Thầu Nước Ngoài (`01/NTNN` — Thông tư `103/2014/TT-BTC`)
+## 1. Thuế Nhà Thầu Nước Ngoài (`01/NTNN` - Thông tư `103/2014/TT-BTC`)
 Doanh nghiệp Việt Nam mua dịch vụ phần mềm, máy chủ đám mây (Cloud/SaaS), bản quyền, quảng cáo trực tuyến (Google, Meta, TikTok…), tư vấn từ tổ chức/cá nhân nước ngoài cần lưu ý:
 1. **Kiểm tra trạng thái đăng ký thuế của Nhà cung cấp nước ngoài (NCCNN):**
    - Tra cứu danh sách NCCNN đã đăng ký trực tiếp tại Việt Nam trên Cổng `https://etaxvn.gdt.gov.vn` (Cổng thông tin dành cho NCCNN).

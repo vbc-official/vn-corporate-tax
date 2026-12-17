@@ -9,12 +9,12 @@ Bộ công cụ dòng lệnh (Node.js thuần, không phụ thuộc thư viện 
   - Chính sách giảm 2% thuế suất GTGT (`10% → 8%`) đến hết **`31/12/2026`**.
 - **Hóa đơn điện tử (NĐ `70/2025/NĐ-CP` sửa đổi NĐ `123/2020/NĐ-CP`):** Thời điểm lập hóa đơn hàng hóa, dịch vụ, xuất khẩu và quy trình xử lý hóa đơn sai sót.
 - **Thuế TNDN (Luật `67/2025/QH15`, NĐ `320/2025/NĐ-CP`, NQ `198/2025/QH15`):**
-  - 3 bậc thuế suất theo tổng doanh thu năm: **15%** (`≤ 3 tỷ`), **17%** (`> 3 – 50 tỷ`), **20%** (`> 50 tỷ`).
+  - 3 bậc thuế suất theo tổng doanh thu năm: **15%** (`≤ 3 tỷ`), **17%** (`> 3 - 50 tỷ`), **20%** (`> 50 tỷ`).
   - **Miễn thuế TNDN 03 năm** kể từ ngày cấp GCN ĐKDN lần đầu cho DNNVV đăng ký mới; miễn 2 năm + giảm 50% trong 4 năm tiếp theo cho DN khởi nghiệp đổi mới sáng tạo.
   - Ngưỡng chi phí được trừ thanh toán không dùng tiền mặt **`≥ 5.000.000 đồng`** (kể cả gộp trong ngày) và quy tắc tạm nộp 4 quý `≥ 80%`.
 - **Thuế TNCN (Luật `109/2025/QH15`, NQ `110/2025/UBTVQH15`):**
   - Mức giảm trừ gia cảnh mới từ kỳ tính thuế 2026: **15.500.000 đ/tháng** (bản thân) và **6.200.000 đ/tháng** (mỗi người phụ thuộc).
-  - **Biểu thuế lũy tiến từng phần 5 bậc mới:** `≤ 10tr (5%)`, `10–30tr (10%)`, `30–60tr (20%)`, `60–100tr (30%)`, `> 100tr (35%)`.
+  - **Biểu thuế lũy tiến từng phần 5 bậc mới:** `≤ 10tr (5%)`, `10-30tr (10%)`, `30-60tr (20%)`, `60-100tr (30%)`, `> 100tr (35%)`.
 - **Quản lý thuế & Kế toán:** Thời hạn khai bổ sung **05 năm** và sử dụng CCCD 12 số làm MST cá nhân (**Luật Quản lý thuế `108/2025/QH15`**, hiệu lực `01/07/2026`); Chế độ kế toán doanh nghiệp mới (**Thông tư `99/2025/TT-BTC`** thay thế TT `200/2014/TT-BTC`, hiệu lực `01/01/2026`) và **Thông tư `133/2016/TT-BTC`**.
 
 ## Cài đặt

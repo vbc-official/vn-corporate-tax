@@ -64,4 +64,4 @@
 ### Công thức phân bổ Thuế GTGT đầu vào dùng chung
 Khi doanh nghiệp bán cả hàng **chịu thuế** và **không chịu thuế (`[26] > 0`)**, phần thuế đầu vào dùng chung không tách riêng được chỉ được khấu trừ theo tỷ lệ:
 $$\text{Tỷ lệ khấu trừ} = \frac{[27] + [32a]}{[26] + [27] + [32a]}$$
-*(Lưu ý: Doanh thu `[32a]` — không phải kê khai tính nộp thuế — vẫn được tính vào tử số để hưởng quyền khấu trừ đầu vào).*
+*(Lưu ý: Doanh thu `[32a]` - không phải kê khai tính nộp thuế - vẫn được tính vào tử số để hưởng quyền khấu trừ đầu vào).*

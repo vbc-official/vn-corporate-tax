@@ -162,7 +162,7 @@ function main() {
 
   console.log(`# LỊCH NGHĨA VỤ THUẾ NĂM ${year}`);
   console.log(`- **Doanh nghiệp:** ${result.companyName} | **MST:** ${result.taxCode}`);
-  console.log(`- **Kỳ kê khai GTGT & TNCN:** **${frequency === "QUARTER" ? "THEO QUÝ" : "THEO THÁNG"}** — ${freqReason}`);
+  console.log(`- **Kỳ kê khai GTGT & TNCN:** **${frequency === "QUARTER" ? "THEO QUÝ" : "THEO THÁNG"}** - ${freqReason}`);
   if (licenseDate) console.log(`- **Ngày cấp ĐKDN lần đầu:** ${licenseDate}`);
   console.log("\n| Kỳ tính thuế | Hồ sơ / Nghĩa vụ | Hạn nộp (đã dời T7/CN/Lễ cố định) | Ghi chú |");
   console.log("| :--- | :--- | :---: | :--- |");

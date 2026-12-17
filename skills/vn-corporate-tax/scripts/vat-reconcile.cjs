@@ -129,7 +129,7 @@ function main() {
           ? `Trả tiền mặt (CASH), cộng dồn ${group.length} HĐ cùng NCC (${inv.taxCode}) ngày ${inv.date} = ${fmt(groupGross)} đ >= 5.000.000 đ.`
           : `Trả tiền mặt (CASH) có tổng thanh toán ${fmt(inv.gross)} đ >= 5.000.000 đ.`;
         cashDisallowedTndnBase += inv.gross;
-        warnings.push(`LOẠI KHẤU TRỪ GTGT & CẢNH BÁO TNDN B4 — HĐ ${inv.invoiceNo} (${inv.name}): ${inv.disallowReason}`);
+        warnings.push(`LOẠI KHẤU TRỪ GTGT & CẢNH BÁO TNDN B4 - HĐ ${inv.invoiceNo} (${inv.name}): ${inv.disallowReason}`);
       }
     }
   }

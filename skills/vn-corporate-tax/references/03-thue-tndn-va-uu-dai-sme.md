@@ -32,7 +32,7 @@ Luật Thuế TNDN số `67/2025/QH15` (hiệu lực từ `01/10/2025`) áp dụ
 
 ## 4. Các khoản Chi phí Không Được Trừ (`Chỉ tiêu B4` trên `03/TNDN`)
 Theo Luật `67/2025/QH15` và **Nghị định `320/2025/NĐ-CP`**, kế toán cần rà soát để cộng lại vào **`Chỉ tiêu B4`** các khoản sau:
-1. **Khoản chi mua HHDV có giá trị từ `5.000.000 đồng` trở lên (gồm VAT) thanh toán bằng tiền mặt** — bao gồm cả trường hợp mua nhiều lần trong cùng một ngày của cùng một người bán có tổng giá trị `≥ 5.000.000 đồng` *(trừ các trường hợp đặc thù được lập bảng kê theo quy định)*.
+1. **Khoản chi mua HHDV có giá trị từ `5.000.000 đồng` trở lên (gồm VAT) thanh toán bằng tiền mặt** - bao gồm cả trường hợp mua nhiều lần trong cùng một ngày của cùng một người bán có tổng giá trị `≥ 5.000.000 đồng` *(trừ các trường hợp đặc thù được lập bảng kê theo quy định)*.
 2. Khoản chi không có hóa đơn, chứng từ hợp pháp hoặc hóa đơn bất hợp pháp.
 3. Tiền lương, tiền công, tiền thưởng đã hạch toán chi phí nhưng **chưa thực chi** cho người lao động tính đến thời hạn nộp hồ sơ quyết toán thuế năm (`31/03`).
 4. Tiền lương, thù lao trả cho **chủ doanh nghiệp tư nhân**, **chủ công ty TNHH một thành viên do cá nhân làm chủ** (không phân biệt có trực tiếp điều hành hay không).
@@ -43,9 +43,9 @@ Theo Luật `67/2025/QH15` và **Nghị định `320/2025/NĐ-CP`**, kế toán 
 ---
 
 ## 5. Công thức Quyết toán & Chuyển lỗ (`03/TNDN`, `03-2/TNDN`)
-1. **Lợi nhuận kế toán trước thuế (`A1`):** `Tổng doanh thu & thu nhập khác − Tổng chi phí kế toán`.
-2. **Thu nhập chịu thuế (`B12`):** `A1 + Các khoản điều chỉnh tăng (B2..B7, đặc biệt B4) − Các khoản điều chỉnh giảm (B9..B11)`.
-3. **Thu nhập tính thuế (`C4`):** `B12 − Thu nhập miễn thuế (C2) − Lỗ kết chuyển từ các năm trước (C3a, Phụ lục 03-2/TNDN)`.
+1. **Lợi nhuận kế toán trước thuế (`A1`):** `Tổng doanh thu & thu nhập khác - Tổng chi phí kế toán`.
+2. **Thu nhập chịu thuế (`B12`):** `A1 + Các khoản điều chỉnh tăng (B2..B7, đặc biệt B4) - Các khoản điều chỉnh giảm (B9..B11)`.
+3. **Thu nhập tính thuế (`C4`):** `B12 - Thu nhập miễn thuế (C2) - Lỗ kết chuyển từ các năm trước (C3a, Phụ lục 03-2/TNDN)`.
    - *Quy tắc chuyển lỗ:* Chỉ được chuyển lỗ **tối đa `05 năm` liên tục** kể từ năm tiếp sau năm phát sinh lỗ, theo nguyên tắc chuyển toàn bộ và liên tục.
-4. **Thuế TNDN phải nộp (`C9` / `D1`):** `C4 × Thuế suất − Thuế được miễn, giảm theo ưu đãi (C11..C15)`.
+4. **Thuế TNDN phải nộp (`C9` / `D1`):** `C4 × Thuế suất - Thuế được miễn, giảm theo ưu đãi (C11..C15)`.
 5. **Giao dịch liên kết (NĐ `132/2020/NĐ-CP` & NĐ `20/2025/NĐ-CP`):** Nếu trong năm có vay mượn tiền từ giám đốc/cổ đông cá nhân nắm giữ tỷ lệ vốn góp theo ngưỡng quy định hoặc giao dịch với công ty liên kết, cần kiểm tra nghĩa vụ lập Phụ lục `GDLK` đi kèm `03/TNDN`.
