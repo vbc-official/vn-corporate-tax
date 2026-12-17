@@ -19,6 +19,12 @@ Bộ công cụ dòng lệnh (Node.js thuần, không phụ thuộc thư viện 
 
 ## Cài đặt
 
+**Tải nhanh:** [Bản phát hành mới nhất (v1.0.0)](https://github.com/vbc-official/vn-corporate-tax/releases/latest), hoặc clone:
+
+```bash
+git clone https://github.com/vbc-official/vn-corporate-tax.git
+```
+
 ### Antigravity (dạng Plugin)
 Chép toàn bộ thư mục `vn-corporate-tax/` vào:
 - Windows: `%USERPROFILE%\.gemini\config\plugins\vn-corporate-tax\`

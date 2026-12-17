@@ -4,8 +4,10 @@
   "version": "1.0.0",
   "author": {
     "name": "Cộng đồng Doanh nghiệp Việt Nam",
-    "url": "https://github.com/cddoanhnghiepvietnam-commits"
+    "url": "https://github.com/vbc-official"
   },
+  "repository": "https://github.com/vbc-official/vn-corporate-tax",
+  "homepage": "https://github.com/vbc-official/vn-corporate-tax",
   "description": "Bộ công cụ và AI Skill hỗ trợ doanh nghiệp Việt Nam lập lịch thuế (bãi bỏ lệ phí môn bài từ 2026), đối soát hóa đơn điện tử & lên tờ khai 01/GTGT (ngưỡng thanh toán không dùng tiền mặt 5 triệu đồng, giảm VAT 8%), tính khấu trừ TNCN 05/KK-TNCN (giảm trừ 15,5 triệu/6,2 triệu, biểu 5 bậc) và ước tính tạm nộp/quyết toán TNDN 03/TNDN (15%/17%/20%, ưu đãi DNNVV 3 năm).",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
