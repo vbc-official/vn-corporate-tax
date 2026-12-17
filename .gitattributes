@@ -1,0 +1,6 @@
+* text=auto eol=lf
+src/** linguist-vendored=false linguist-generated=false linguist-detectable=true
+scripts/** linguist-vendored=false linguist-generated=false linguist-detectable=true
+cli/** linguist-vendored=false linguist-generated=false linguist-detectable=true
+tools/** linguist-vendored=false linguist-generated=false linguist-detectable=true
+skills/** linguist-vendored=false linguist-generated=false linguist-detectable=true
