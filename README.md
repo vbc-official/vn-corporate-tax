@@ -1,4 +1,4 @@
-# VN Corporate Tax — Hỗ trợ Khai báo Thuế Doanh nghiệp Việt Nam (Chuẩn 2026)
+# VN Corporate Tax - Hỗ trợ Khai báo Thuế Doanh nghiệp Việt Nam (Chuẩn 2026)
 
 Bộ công cụ dòng lệnh (Node.js thuần, không phụ thuộc thư viện ngoài) và AI Skill (`SKILL.md`) dành cho Antigravity, Claude Code, Gemini CLI, Cursor… giúp kế toán và chủ doanh nghiệp **lập lịch nghĩa vụ thuế, đối soát hóa đơn điện tử, tính toán và kiểm tra số liệu tờ khai** trước khi nhập lên HTKK và nộp qua Cổng Thuế điện tử (`thuedientu.gdt.gov.vn`).
 
