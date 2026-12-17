@@ -1,0 +1,16 @@
+{
+  "name": "vn-corporate-tax",
+  "displayName": "Hỗ trợ Khai báo Thuế Doanh nghiệp Việt Nam (Chuẩn Pháp lý 2026)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Cộng đồng Doanh nghiệp Việt Nam",
+    "url": "https://github.com/cddoanhnghiepvietnam-commits"
+  },
+  "description": "Bộ công cụ và AI Skill hỗ trợ doanh nghiệp Việt Nam lập lịch thuế (bãi bỏ lệ phí môn bài từ 2026), đối soát hóa đơn điện tử & lên tờ khai 01/GTGT (ngưỡng thanh toán không dùng tiền mặt 5 triệu đồng, giảm VAT 8%), tính khấu trừ TNCN 05/KK-TNCN (giảm trừ 15,5 triệu/6,2 triệu, biểu 5 bậc) và ước tính tạm nộp/quyết toán TNDN 03/TNDN (15%/17%/20%, ưu đãi DNNVV 3 năm).",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Lập lịch kê khai và nộp thuế năm 2026 cho doanh nghiệp của tôi",
+    "Đối soát bảng kê hóa đơn điện tử và lên chỉ tiêu tờ khai 01/GTGT",
+    "Tính thuế TNCN 5 bậc năm 2026 và ước tính quyết toán TNDN 03/TNDN"
+  ]
+}

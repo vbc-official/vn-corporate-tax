@@ -1,0 +1,15 @@
+# Hồ sơ thuế thật & dữ liệu doanh nghiệp
+tax-profile.json
+ho-so-thue/
+*.xml
+*.pfx
+*.p12
+*invoice*.xlsx
+*hoa-don*.xlsx
+*bang-luong*.xlsx
+*payroll*.xlsx
+
+# Môi trường & hệ thống
+node_modules/
+.DS_Store
+Thumbs.db

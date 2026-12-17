@@ -1,0 +1,19 @@
+{
+  "companyName": "CÔNG TY TNHH CÔNG NGHỆ MINH ANH",
+  "taxCode": "0109998888",
+  "licenseIssueDate": "2026-04-01",
+  "priorYearRevenue": 0,
+  "filingFrequencyOverride": "",
+  "accountingRegime": "TT99",
+  "isSme": true,
+  "isInnovationStartup": false,
+  "hasEmployees": true,
+  "hasForeignContractors": false,
+  "vatCarryoverFromPriorPeriod": 2500000,
+  "citQuarterPaid": {
+    "q1": 0,
+    "q2": 0,
+    "q3": 0,
+    "q4": 0
+  }
+}

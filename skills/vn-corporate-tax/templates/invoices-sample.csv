@@ -1,0 +1,10 @@
+type,date,invoice_no,counterparty_tax_code,counterparty_name,tax_rate,pretax_amount,vat_amount,payment_method,deductible_scope,reduced_8pct_eligible
+PURCHASE,2026-10-05,0000101,0101112223,Công ty TNHH Hạ tầng Số A,8,10000000,800000,BANK,taxable,true
+PURCHASE,2026-10-08,0000245,0102223334,Công ty CP Viễn thông B,10,4000000,400000,CASH,taxable,false
+PURCHASE,2026-10-10,0000312,0103334445,Công ty Thiết bị Văn phòng C,8,5000000,400000,CASH,taxable,true
+PURCHASE,2026-10-12,0000401,0104445556,Cửa hàng Văn phòng phẩm D,10,3000000,300000,CASH,taxable,false
+PURCHASE,2026-10-12,0000409,0104445556,Cửa hàng Văn phòng phẩm D,10,3000000,300000,CASH,taxable,false
+PURCHASE,2026-10-15,0000550,0105556667,Công ty Kế toán E,8,6000000,480000,BANK,shared,true
+SALE,2026-10-18,0000001,0106667778,Khách hàng Doanh nghiệp X,8,20000000,1600000,BANK,taxable,true
+SALE,2026-10-22,0000002,0107778889,Khách hàng Doanh nghiệp Y,10,15000000,1500000,BANK,taxable,false
+SALE,2026-10-25,0000003,0108889990,Khách hàng Giáo dục Z,exempt,5000000,0,BANK,exempt,false

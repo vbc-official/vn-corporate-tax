@@ -1,0 +1,7 @@
+employee_id,full_name,id_number,resident,contract_type,gross_income,exempt_allowances,mandatory_insurance,dependents,commitment_08,startup_rd_expert
+NV01,Nguyễn Văn An,001090001122,true,gt3m,32000000,1500000,2625000,1,false,false
+NV02,Trần Thị Bình,001192003344,true,gt3m,18000000,730000,1890000,0,false,false
+NV03,Lê Minh Cường,001095005566,true,lt3m,4000000,0,0,0,false,false
+NV04,Phạm Thu Dung,001198007788,true,lt3m,3000000,0,0,0,true,false
+NV05,Alex Mercer,PASSPORT9988,false,lt3m,15000000,0,0,0,false,false
+NV06,Hoàng Quốc Bảo,001088009900,true,gt3m,55000000,2000000,4914000,2,false,true
