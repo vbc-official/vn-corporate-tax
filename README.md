@@ -50,7 +50,7 @@ node skills/vn-corporate-tax/scripts/cit-estimator.cjs --revenue 2400000000 --ex
 ```
 
 ## Lưu ý pháp lý
-Bộ công cụ này hỗ trợ tính toán, đối soát và chuẩn hóa dữ liệu kế toán — thuế, **không thay thế tư vấn thuế chuyên sâu hoặc đại lý thuế có chứng chỉ hành nghề**. Doanh nghiệp tự chịu trách nhiệm kiểm tra lại chứng từ gốc trước khi kết xuất XML từ HTKK và ký số nộp lên Cổng Thuế điện tử. Tuyệt đối không đưa file chứa MST thật, hóa đơn thật hoặc bảng lương nhân sự lên kho mã công khai.
+Bộ công cụ này hỗ trợ tính toán, đối soát và chuẩn hóa dữ liệu kế toán - thuế, **không thay thế tư vấn thuế chuyên sâu hoặc đại lý thuế có chứng chỉ hành nghề**. Doanh nghiệp tự chịu trách nhiệm kiểm tra lại chứng từ gốc trước khi kết xuất XML từ HTKK và ký số nộp lên Cổng Thuế điện tử. Tuyệt đối không đưa file chứa MST thật, hóa đơn thật hoặc bảng lương nhân sự lên kho mã công khai.
 
 ## Giấy phép
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Cộng đồng Doanh nghiệp Việt Nam.
