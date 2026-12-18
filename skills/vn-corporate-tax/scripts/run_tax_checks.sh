@@ -18,8 +18,20 @@ case "${CMD}" in
   cit)
     node "${SCRIPTS_DIR}/cit-estimator.cjs" "$@"
     ;;
+  ingest)
+    python3 "${SCRIPTS_DIR}/gdt_einvoice_ingest.py" "$@"
+    ;;
+  export-xml)
+    python3 "${SCRIPTS_DIR}/htkk_xml_exporter.py" "$@"
+    ;;
+  validate-xml)
+    node "${SCRIPTS_DIR}/htkk_xml_validator.cjs" "$@"
+    ;;
+  tvan)
+    node "${SCRIPTS_DIR}/tvan_einvoice_connector.ts" "$@"
+    ;;
   *)
-    echo "Usage: bash run_tax_checks.sh <calendar|vat|pit|cit> [args]"
+    echo "Usage: bash run_tax_checks.sh <calendar|vat|pit|cit|ingest|export-xml|validate-xml|tvan> [args]"
     exit 1
     ;;
 esac

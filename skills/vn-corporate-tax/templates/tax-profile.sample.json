@@ -1,6 +1,6 @@
 {
-  "companyName": "CÔNG TY TNHH CÔNG NGHỆ MINH ANH",
-  "taxCode": "0109998888",
+  "companyName": "CÔNG TY TNHH CÔNG NGHỆ MẪU VBC",
+  "taxCode": "0100000000",
   "licenseIssueDate": "2026-04-01",
   "priorYearRevenue": 0,
   "filingFrequencyOverride": "",
@@ -10,6 +10,13 @@
   "hasEmployees": true,
   "hasForeignContractors": false,
   "vatCarryoverFromPriorPeriod": 2500000,
+  "address": "Số 10 Phố Mẫu, Phường Dịch Vọng Hậu",
+  "district": "Quận Cầu Giấy",
+  "province": "Thành phố Hà Nội",
+  "phone": "0240000000",
+  "email": "ke-toan@example.vn",
+  "taxAuthorityCode": "10100",
+  "taxAuthorityName": "Cục Thuế Thành phố Hà Nội",
   "citQuarterPaid": {
     "q1": 0,
     "q2": 0,
